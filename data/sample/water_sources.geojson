@@ -3,42 +3,182 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [32.6500, 39.9800] },
+      "geometry": { "type": "Point", "coordinates": [27.7030, 37.0650] },
       "properties": {
-        "id": 1, "name": "Kurtboğazı Barajı", "type": "dam",
-        "capacity_m3": 75000000, "current_m3": 52500000
+        "id": 1,
+        "name": "Mumcular Barajı",
+        "type": "dam",
+        "capacity_m3": 18000000,
+        "current_m3": 9000000,
+        "district": "Milas"
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [32.5000, 40.1500] },
+      "geometry": { "type": "Point", "coordinates": [27.8520, 37.2850] },
       "properties": {
-        "id": 2, "name": "Çamlıdere Barajı", "type": "dam",
-        "capacity_m3": 1030000000, "current_m3": 720000000
+        "id": 2,
+        "name": "Geyik Barajı",
+        "type": "dam",
+        "capacity_m3": 40000000,
+        "current_m3": 15000000,
+        "district": "Yatağan"
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [32.9800, 39.8500] },
+      "geometry": { "type": "Point", "coordinates": [28.4180, 37.0980] },
       "properties": {
-        "id": 3, "name": "Eymir Gölü", "type": "pond",
-        "capacity_m3": 8000000, "current_m3": 6400000
+        "id": 3,
+        "name": "Ula Göleti",
+        "type": "pond",
+        "capacity_m3": 1500000,
+        "current_m3": 1200000,
+        "district": "Ula"
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [32.8900, 40.0200] },
+      "geometry": { "type": "Point", "coordinates": [28.2500, 36.8850] },
       "properties": {
-        "id": 4, "name": "Tatlar Rezervuarı", "type": "reservoir",
-        "capacity_m3": 2500000, "current_m3": 875000
+        "id": 4,
+        "name": "Marmaris Atatürk Barajı",
+        "type": "reservoir",
+        "capacity_m3": 35000000,
+        "current_m3": 24500000,
+        "district": "Marmaris"
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [33.0500, 39.9600] },
+      "geometry": { "type": "Point", "coordinates": [28.3660, 37.2150] },
       "properties": {
-        "id": 5, "name": "İtfaiye Su Deposu", "type": "tank",
-        "capacity_m3": 50000, "current_m3": 45000
+        "id": 5,
+        "name": "Menteşe Merkez Su Deposu",
+        "type": "tank",
+        "capacity_m3": 50000,
+        "current_m3": 45000,
+        "district": "Menteşe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.6500, 36.9700] },
+      "properties": {
+        "id": 6,
+        "name": "Köyceğiz Gölü",
+        "type": "lake",
+        "capacity_m3": 1200000000,
+        "current_m3": 1000000000,
+        "district": "Köyceğiz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.6800, 36.9500] },
+      "properties": {
+        "id": 7,
+        "name": "Köyceğiz Göleti",
+        "type": "pond",
+        "capacity_m3": 3000000,
+        "current_m3": 2100000,
+        "district": "Köyceğiz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [29.3500, 36.6500] },
+      "properties": {
+        "id": 8,
+        "name": "Girdev Gölü",
+        "type": "lake",
+        "capacity_m3": 8000000,
+        "current_m3": 6500000,
+        "district": "Fethiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [29.1200, 36.7800] },
+      "properties": {
+        "id": 9,
+        "name": "Esenköy Göleti",
+        "type": "pond",
+        "capacity_m3": 800000,
+        "current_m3": 600000,
+        "district": "Fethiye"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [27.6800, 36.7200] },
+      "properties": {
+        "id": 10,
+        "name": "Datça Su Deposu",
+        "type": "tank",
+        "capacity_m3": 30000,
+        "current_m3": 25000,
+        "district": "Datça"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.0500, 36.6900] },
+      "properties": {
+        "id": 11,
+        "name": "Bozburun Göleti",
+        "type": "pond",
+        "capacity_m3": 500000,
+        "current_m3": 350000,
+        "district": "Marmaris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [27.7800, 37.3100] },
+      "properties": {
+        "id": 12,
+        "name": "Milas Göleti",
+        "type": "pond",
+        "capacity_m3": 2000000,
+        "current_m3": 1400000,
+        "district": "Milas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.1300, 37.3400] },
+      "properties": {
+        "id": 13,
+        "name": "Yatağan Göleti",
+        "type": "pond",
+        "capacity_m3": 1200000,
+        "current_m3": 900000,
+        "district": "Yatağan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.7700, 36.8300] },
+      "properties": {
+        "id": 14,
+        "name": "Ortaca Göleti",
+        "type": "pond",
+        "capacity_m3": 1800000,
+        "current_m3": 1300000,
+        "district": "Ortaca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.7900, 36.7700] },
+      "properties": {
+        "id": 15,
+        "name": "Dalaman Çayı Alım Noktası",
+        "type": "river",
+        "capacity_m3": 999999999,
+        "current_m3": 999999999,
+        "district": "Dalaman"
       }
     }
   ]

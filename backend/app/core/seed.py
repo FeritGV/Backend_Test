@@ -23,7 +23,10 @@ async def _seed_zones(db: AsyncSession):
             id=p["id"], name=p["name"],
             lat=f["geometry"]["coordinates"][1],
             lon=f["geometry"]["coordinates"][0],
-            methane=p["methane"], score=0,
+            methane=p.get("methane", 0),
+            temperature=p.get("temperature", 0.0),
+            humidity=p.get("humidity", 0.0),
+            score=0,
         ))
     await db.commit()
 

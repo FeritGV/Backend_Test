@@ -3,23 +3,147 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [32.8597, 39.9334] },
-      "properties": { "id": 1, "name": "Sincan Atık Sahası", "methane": 320 }
+      "geometry": { "type": "Point", "coordinates": [28.3665, 37.2153] },
+      "properties": {
+        "id": 1,
+        "name": "Menteşe Katı Atık Düzenli Depolama Tesisi",
+        "district": "Menteşe",
+        "methane": 320,
+        "temperature": 34.0,
+        "humidity": 28.0
+      }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [32.7200, 39.9500] },
-      "properties": { "id": 2, "name": "Etimesgut Çöplüğü", "methane": 150 }
+      "geometry": { "type": "Point", "coordinates": [27.6961, 37.0864] },
+      "properties": {
+        "id": 2,
+        "name": "Bodrum (Mumcular) Katı Atık Tesisi",
+        "district": "Bodrum",
+        "methane": 150,
+        "temperature": 36.5,
+        "humidity": 22.0
+      }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [33.0100, 39.8900] },
-      "properties": { "id": 3, "name": "Mamak Depolama Alanı", "methane": 480 }
+      "geometry": { "type": "Point", "coordinates": [29.1164, 36.6217] },
+      "properties": {
+        "id": 3,
+        "name": "Fethiye Katı Atık Tesisi",
+        "district": "Fethiye",
+        "methane": 480,
+        "temperature": 38.0,
+        "humidity": 18.0
+      }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [32.9500, 39.9800] },
-      "properties": { "id": 4, "name": "Keçiören Atık Bölgesi", "methane": 90 }
+      "geometry": { "type": "Point", "coordinates": [28.2742, 36.8550] },
+      "properties": {
+        "id": 4,
+        "name": "Marmaris Katı Atık Tesisi",
+        "district": "Marmaris",
+        "methane": 90,
+        "temperature": 35.0,
+        "humidity": 30.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [27.7850, 37.3020] },
+      "properties": {
+        "id": 5,
+        "name": "Milas Katı Atık Depolama Sahası",
+        "district": "Milas",
+        "methane": 260,
+        "temperature": 33.5,
+        "humidity": 25.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.1420, 37.3380] },
+      "properties": {
+        "id": 6,
+        "name": "Yatağan Termik Santral Atık Sahası",
+        "district": "Yatağan",
+        "methane": 410,
+        "temperature": 40.0,
+        "humidity": 15.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.6620, 36.9720] },
+      "properties": {
+        "id": 7,
+        "name": "Köyceğiz Katı Atık Tesisi",
+        "district": "Köyceğiz",
+        "methane": 175,
+        "temperature": 37.0,
+        "humidity": 24.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [27.6730, 36.7150] },
+      "properties": {
+        "id": 8,
+        "name": "Datça Katı Atık Depolama Alanı",
+        "district": "Datça",
+        "methane": 70,
+        "temperature": 38.5,
+        "humidity": 20.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.7650, 36.8180] },
+      "properties": {
+        "id": 9,
+        "name": "Ortaca Katı Atık Tesisi",
+        "district": "Ortaca",
+        "methane": 195,
+        "temperature": 36.0,
+        "humidity": 26.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [29.0480, 36.5380] },
+      "properties": {
+        "id": 10,
+        "name": "Seydikemer Katı Atık Sahası",
+        "district": "Seydikemer",
+        "methane": 230,
+        "temperature": 39.0,
+        "humidity": 17.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.7820, 36.7680] },
+      "properties": {
+        "id": 11,
+        "name": "Dalaman Katı Atık Depolama Tesisi",
+        "district": "Dalaman",
+        "methane": 310,
+        "temperature": 37.5,
+        "humidity": 21.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [28.4560, 37.1050] },
+      "properties": {
+        "id": 12,
+        "name": "Ula Katı Atık Sahası",
+        "district": "Ula",
+        "methane": 140,
+        "temperature": 33.0,
+        "humidity": 29.0
+      }
     }
   ]
 }
