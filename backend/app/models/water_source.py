@@ -7,6 +7,8 @@ class SourceType(str, enum.Enum):
     pond      = "pond"
     reservoir = "reservoir"
     tank      = "tank"
+    lake      = "lake"
+    river     = "river"
 
 class WaterSource(Base):
     __tablename__ = "water_sources"
