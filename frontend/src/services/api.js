@@ -15,7 +15,20 @@ export async function fetchZoneScore(zoneId) {
   return data
 }
 
+function isMuğla(lat, lon) {
+  return (
+    lat >= 36.0 &&
+    lat <= 37.5 &&
+    lon >= 27.0 &&
+    lon <= 29.5
+  )
+}
+
 export async function fetchWeather(lat, lon) {
+  if (!isMuğla(lat, lon)) {
+    throw new Error('Sadece Muğla bölgesi destekleniyor')
+  }
+
   const { data } = await api.get(`/weather/${lat}/${lon}`)
   return data
 }

@@ -11,12 +11,13 @@ import VehicleList from '../components/Vehicles/VehicleList'
 import { useRouting } from '../context/RoutingContext'
 import { useRisk } from '../context/RiskContext'
 
+
 mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN
 
 function Phase2Inner() {
   const mapContainer = useRef(null)
-  const mapRef       = useRef(null)
-  const navigate     = useNavigate()
+  const mapRef = useRef(null)
+  const navigate = useNavigate()
   const { loadWaterSources } = useRouting()
   const { activeRoute } = useRouting()
 
@@ -89,9 +90,9 @@ export default function Phase2() {
 }
 
 const styles = {
-  header:  { padding: '20px 16px 16px', borderBottom: '1px solid #2d3148' },
-  title:   { fontSize: 17, fontWeight: 700, marginBottom: 4 },
-  phase:   { fontSize: 12, color: '#64748b' },
+  header: { padding: '20px 16px 16px', borderBottom: '1px solid #2d3148' },
+  title: { fontSize: 17, fontWeight: 700, marginBottom: 4 },
+  phase: { fontSize: 12, color: '#64748b' },
   divider: { height: 1, background: '#2d3148', margin: '8px 0' },
   nextBtn: {
     width: '100%', background: '#ea580c', color: '#fff', border: 'none',

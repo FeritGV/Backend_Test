@@ -8,7 +8,7 @@ export default function App() {
   return (
     <RiskProvider>
       <Routes>
-        <Route path="/"        element={<Phase1 />} />
+        <Route path="/" element={<Phase1 />} />
         <Route path="/phase-2" element={<Phase2 />} />
         <Route path="/phase-3" element={<Phase3 />} />
       </Routes>
