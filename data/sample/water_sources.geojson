@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [32.6500, 39.9800] },
+      "properties": {
+        "id": 1, "name": "Kurtboğazı Barajı", "type": "dam",
+        "capacity_m3": 75000000, "current_m3": 52500000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [32.5000, 40.1500] },
+      "properties": {
+        "id": 2, "name": "Çamlıdere Barajı", "type": "dam",
+        "capacity_m3": 1030000000, "current_m3": 720000000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [32.9800, 39.8500] },
+      "properties": {
+        "id": 3, "name": "Eymir Gölü", "type": "pond",
+        "capacity_m3": 8000000, "current_m3": 6400000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [32.8900, 40.0200] },
+      "properties": {
+        "id": 4, "name": "Tatlar Rezervuarı", "type": "reservoir",
+        "capacity_m3": 2500000, "current_m3": 875000
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [33.0500, 39.9600] },
+      "properties": {
+        "id": 5, "name": "İtfaiye Su Deposu", "type": "tank",
+        "capacity_m3": 50000, "current_m3": 45000
+      }
+    }
+  ]
+}

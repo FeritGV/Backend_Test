@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: yangin-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: yangin-db
+          property: connectionString
+      - key: OPENWEATHER_API_KEY
+        sync: false
+      - key: RISK_ALERT_THRESHOLD
+        value: "70"
+      - key: NOTIFICATION_WEBHOOK_URL
+        value: ""
+
+databases:
+  - name: yangin-db
+    databaseName: yangin_db
+    user: postgres
+    plan: free

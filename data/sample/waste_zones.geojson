@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [32.8597, 39.9334] },
+      "properties": { "id": 1, "name": "Sincan Atık Sahası", "methane": 320 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [32.7200, 39.9500] },
+      "properties": { "id": 2, "name": "Etimesgut Çöplüğü", "methane": 150 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [33.0100, 39.8900] },
+      "properties": { "id": 3, "name": "Mamak Depolama Alanı", "methane": 480 }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [32.9500, 39.9800] },
+      "properties": { "id": 4, "name": "Keçiören Atık Bölgesi", "methane": 90 }
+    }
+  ]
+}
