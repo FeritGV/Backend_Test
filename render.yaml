@@ -2,8 +2,8 @@ services:
   - type: web
     name: yangin-backend
     runtime: docker
-    dockerfilePath: ./backend/Dockerfile
-    dockerContext: ./backend
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
     healthCheckPath: /health
     envVars:
       - key: DATABASE_URL
@@ -16,6 +16,8 @@ services:
         value: "70"
       - key: NOTIFICATION_WEBHOOK_URL
         value: ""
+      - key: VITE_MAPBOX_TOKEN
+        sync: false
 
 databases:
   - name: yangin-db

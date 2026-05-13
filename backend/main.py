@@ -1,8 +1,11 @@
 from contextlib import asynccontextmanager
 import logging
+import pathlib
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from app.api.routes import risk, weather, alerts, water_sources, routing, vehicles, pollution
 from app.core.database import init_db, AsyncSessionLocal
 from app.core.seed import seed
@@ -39,3 +42,15 @@ app.include_router(pollution.router,     prefix="/api/pollution",       tags=["p
 @app.get("/health")
 def health():
     return {"status": "ok"}
+
+# Built frontend'i serve et (Docker build'da frontend_dist/ oluşur)
+_frontend = pathlib.Path(__file__).parent / "frontend_dist"
+if _frontend.exists():
+    app.mount("/assets", StaticFiles(directory=str(_frontend / "assets")), name="assets")
+
+    @app.get("/{full_path:path}", include_in_schema=False)
+    async def spa_fallback(full_path: str):
+        candidate = _frontend / full_path
+        if candidate.is_file():
+            return FileResponse(candidate)
+        return FileResponse(_frontend / "index.html")
