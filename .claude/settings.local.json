@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash(npm --version)",
-      "Bash(docker --version)"
+      "Bash(docker --version)",
+      "PowerShell(python -c \"import pandas; import sklearn; print\\('pandas:', pandas.__version__, 'sklearn:', sklearn.__version__\\)\")",
+      "PowerShell(Start-Sleep -Seconds 5; Invoke-RestMethod -Uri \"http://localhost:8000/health\" -ErrorAction SilentlyContinue)"
     ]
   }
 }
